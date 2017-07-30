@@ -1,1 +1,1 @@
-* Custom version of bodies for each player
+* Custom version of bodies for each player: will allow for bombs to be invisible for all except placer
