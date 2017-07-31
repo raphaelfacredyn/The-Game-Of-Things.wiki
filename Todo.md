@@ -3,6 +3,7 @@
     * Invisible bullets
     * Bullets that don't hurt their shooter
     * New more damaging bullets
+    * Faster bullets
     * Tracking bullets (maybe)
 * Move more things to server-client-commons
 * Chain of kill behind you that might do something (maybe)
